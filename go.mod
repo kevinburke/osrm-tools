@@ -8,7 +8,7 @@ require (
 	github.com/BurntSushi/toml v1.6.0
 	github.com/kevinburke/handlers v0.50.0
 	github.com/paulmach/osm v0.9.0
-	github.com/twpayne/go-geos v0.23.0
+	github.com/twpayne/go-geos v0.24.0
 )
 
 require (
