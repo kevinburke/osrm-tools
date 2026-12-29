@@ -7,7 +7,7 @@ toolchain go1.27.4
 require (
 	github.com/BurntSushi/toml v1.6.0
 	github.com/kevinburke/handlers v0.50.0
-	github.com/paulmach/osm v0.9.0
+	github.com/paulmach/osm v0.10.0
 	github.com/twpayne/go-geos v0.23.0
 )
 
@@ -17,7 +17,7 @@ require (
 	github.com/inconshreveable/log15/v3 v3.2.1 // indirect
 	github.com/kevinburke/differ v1.4.0 // indirect
 	github.com/kevinburke/rest/v2 v2.15.0 // indirect
-	github.com/paulmach/orb v0.14.0 // indirect
+	github.com/paulmach/orb v0.15.0 // indirect
 	github.com/paulmach/protoscan v0.2.1 // indirect
 	go.mongodb.org/mongo-driver/v2 v2.10.0 // indirect
 	golang.org/x/exp/typeparams v0.0.0-20231108232855-2478ac86f678 // indirect
